@@ -1,0 +1,17 @@
+Version 4
+SymbolType BLOCK
+RECTANGLE Normal -80 -56 16 88
+TEXT -78 102 Left 2 ACK FET
+WINDOW 0 -34 -61 Bottom 2
+PIN -80 -32 LEFT 8
+PINATTR PinName Ack
+PINATTR SpiceOrder 1
+PIN -80 64 LEFT 8
+PINATTR PinName DGND
+PINATTR SpiceOrder 2
+PIN -80 0 LEFT 8
+PINATTR PinName Rail_L
+PINATTR SpiceOrder 3
+PIN -80 32 LEFT 8
+PINATTR PinName Rail_R
+PINATTR SpiceOrder 4
