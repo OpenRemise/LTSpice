@@ -1,0 +1,29 @@
+* --- 1. RailSync_no_load ---
+.meas TRAN Trise_nl TRIG V(RailSync_no_load)=1.14 RISE=1 TARG V(RailSync_no_load)=10.26 RISE=1
+.meas TRAN Tend_nl FIND time WHEN V(RailSync_no_load)=10.26 RISE=1
+.meas TRAN Tfall_nl TRIG V(RailSync_no_load)=10.26 FALL=LAST TARG V(RailSync_no_load)=1.14 TD=Tend_nl FALL=1
+
+* --- 2. RailSync_load ---
+.meas TRAN Trise_l TRIG V(RailSync_load)=1.14 RISE=1 TARG V(RailSync_load)=10.26 RISE=1
+.meas TRAN Tend_l FIND time WHEN V(RailSync_load)=10.26 RISE=1
+.meas TRAN Tfall_l TRIG V(RailSync_load)=10.26 FALL=LAST TARG V(RailSync_load)=1.14 TD=Tend_l FALL=1
+
+* --- 3. RailSync_filt_no_load ---
+.meas TRAN Trise_fnl TRIG V(RailSync_filt_no_load)=1.14 RISE=1 TARG V(RailSync_filt_no_load)=10.26 RISE=1
+.meas TRAN Tend_fnl FIND time WHEN V(RailSync_filt_no_load)=10.26 RISE=1
+.meas TRAN Tfall_fnl TRIG V(RailSync_filt_no_load)=10.26 FALL=LAST TARG V(RailSync_filt_no_load)=1.14 TD=Tend_fnl FALL=1
+
+* --- 4. RailSync_filt_load ---
+.meas TRAN Trise_fl TRIG V(RailSync_filt_load)=1.14 RISE=1 TARG V(RailSync_filt_load)=10.26 RISE=1
+.meas TRAN Tend_fl FIND time WHEN V(RailSync_filt_load)=10.26 RISE=1
+.meas TRAN Tfall_fl TRIG V(RailSync_filt_load)=10.26 FALL=LAST TARG V(RailSync_filt_load)=1.14 TD=Tend_fl FALL=1
+
+* --- Pretty Print in Nanoseconds (ns) ---
+.meas TRAN Trise_no_load_ns PARAM Trise_nl*1e9
+.meas TRAN Tfall_no_load_ns PARAM Tfall_nl*1e9
+.meas TRAN Trise_load_ns PARAM Trise_l*1e9
+.meas TRAN Tfall_load_ns PARAM Tfall_l*1e9
+.meas TRAN Trise_filt_no_load_ns PARAM Trise_fnl*1e9
+.meas TRAN Tfall_filt_no_load_ns PARAM Tfall_fnl*1e9
+.meas TRAN Trise_filt_load_ns PARAM Trise_fl*1e9
+.meas TRAN Tfall_filt_load_ns PARAM Tfall_fl*1e9
